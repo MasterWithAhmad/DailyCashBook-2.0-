@@ -1,0 +1,70 @@
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+**/bin/
+**/obj/
+*.exe
+*.dll
+*.pdb
+*.app
+*.appx
+*.appxbundle
+
+# Rider / ReSharper
+.idea/
+*.sln.iml
+_ReSharper*/
+*.DotSettings.user
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+.packages/
+packages/
+.nuget/
+
+# Logs and databases
+*.log
+activity.log
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# Publish
+publish/
+
+# IIS Express
+IISExpress/
+
+# User-specific files
+*.rsuser
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Node
+node_modules/
+
+# Others
+*.vsix
+*.cache
+
+# Do not ignore source files or designer files
+# (keep .cs, .resx, .Designer.cs under source control)

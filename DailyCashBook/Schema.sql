@@ -1,0 +1,19 @@
+CREATE TABLE Users (
+    UserId INT IDENTITY(1,1) PRIMARY KEY,
+    Username NVARCHAR(50) NOT NULL UNIQUE,
+    PasswordHash NVARCHAR(255) NOT NULL,
+    FullName NVARCHAR(100) NOT NULL,
+    Role NVARCHAR(20) NOT NULL DEFAULT 'Cashier'
+);
+
+CREATE TABLE DailySales (
+    SaleId INT IDENTITY(1,1) PRIMARY KEY,
+    SaleDate DATE NOT NULL,
+    UserId INT NOT NULL FOREIGN KEY REFERENCES Users(UserId),
+    ItemNo INT NOT NULL,
+    Description NVARCHAR(255) NOT NULL,
+    Quantity NVARCHAR(50) NOT NULL,
+    UnitPrice DECIMAL(10, 2) NULL,
+    Amount DECIMAL(10, 2) NOT NULL,
+    Profit DECIMAL(10, 2) NULL
+);
