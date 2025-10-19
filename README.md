@@ -42,7 +42,7 @@ Simple Windows Forms application for daily sales tracking and user management.
 ## Running
 
 - Open the solution in Visual Studio and build (`Build -> Build Solution`).
-- Run the app (F5) — the login screen appears.
+- Run the app (F5) â€” the login screen appears.
 
 ## Passwords
 
@@ -53,6 +53,14 @@ Simple Windows Forms application for daily sales tracking and user management.
 
 - File stored at: `<app folder>/activity.log`.
 - Contains timestamped entries (e.g. `2025-10-19 14:00:00 | User logged in: alice | Role: Cashier`).
+
+## Screenshots
+
+`screenshots/` directory.
+
+![Dashboard screenshot](screenshots/2.png)
+
+![Another screenshot](screenshots/3.png)
 
 ## Troubleshooting
 
@@ -70,5 +78,3 @@ Simple Windows Forms application for daily sales tracking and user management.
 - Move activity logs to a DB table for better querying and retention.
 - Add password-salt and PBKDF2/Argon2 for stronger password storage.
 - Add column sorting and double-click handlers to open sale details in Dashboard.
-
-If you want, I can add SQL scripts for the `Users` and `DailySales` tables or prepare a migration script.```
